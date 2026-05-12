@@ -211,7 +211,6 @@
                     "Edibility": 55,
                     "ContextTags": [
                         "{{ModId}}",
-                        "{{ModId}}_DragonEgg",
                         "mayo_item",
                         "use_reverse_name_for_sorting",
                         "color_blue"
@@ -266,34 +265,6 @@
                     ],
                     "Texture": "Mods/EveriasDragonsExtended/ObjectSpritesheet",
                     "SpriteIndex": 35
-                },
-                "{{ModId}}_Foaming_Gin_Dragon": {
-                    "Name": "Foaming Gin Dragon",
-                    "DisplayName": "{{i18n:Foaming_Gin_Dragon.DisplayName}}",
-                    "Description": "{{i18n:Foaming_Gin_Dragon.Description}}",
-                    "Price": 375,
-                    "Type": "Basic",
-                    "Category": -7,
-                    "IsDrink": true,
-                    "Edibility": 20,
-                    "Buffs": [
-                        {
-                            "Id": "Tipsy",
-                            "BuffId": "17",
-                            "IconTexture": null,
-                            "IconSpriteIndex": 0,
-                            "Duration": 0,
-                            "IsDebuff": false,
-                            "GlowColor": null,
-                            "CustomAttributes": null,
-                            "CustomFields": null
-                        }
-                    ],
-                    "ContextTags": [
-                        "{{ModId}}"
-                    ],
-                    "Texture": "Mods/EveriasDragonsExtended/ObjectSpritesheet",
-                    "SpriteIndex": 36
                 }
             }
         },
@@ -352,6 +323,34 @@
             "Action": "EditData",
             "Target": "Data/Objects",
             "Entries": {
+                "{{ModId}}_Foaming_Gin_Dragon": {
+                    "Name": "Foaming Gin Dragon",
+                    "DisplayName": "{{i18n:Foaming_Gin_Dragon.DisplayName}}",
+                    "Description": "{{i18n:Foaming_Gin_Dragon.Description}}",
+                    "Price": 375,
+                    "Type": "Basic",
+                    "Category": -7,
+                    "IsDrink": true,
+                    "Edibility": 20,
+                    "Buffs": [
+                        {
+                            "Id": "Tipsy",
+                            "BuffId": "17",
+                            "IconTexture": null,
+                            "IconSpriteIndex": 0,
+                            "Duration": 0,
+                            "IsDebuff": false,
+                            "GlowColor": null,
+                            "CustomAttributes": null,
+                            "CustomFields": null
+                        }
+                    ],
+                    "ContextTags": [
+                        "{{ModId}}"
+                    ],
+                    "Texture": "Mods/EveriasDragonsExtended/ObjectSpritesheet",
+                    "SpriteIndex": 36
+                },
                 "{{ModId}}_FabergeDragonEgg.Aqua": {
                     "Name": "_FabergeDragonEgg.Aqua",
                     "DisplayName": "{{i18n:FabergeDragonEgg.Aqua.DisplayName}}",
